@@ -12,6 +12,11 @@ Single source of truth for where I am. Any agent or environment (Mac, office lap
 - Open questions / next step
 -->
 
+### 2026-12-21 — Follow-up: softmax, ReLU, slope and gradient, MSE
+- Covered in chat (not yet added to the lesson notes): logits to softmax probabilities; slope as rise over run; slope on a curve; ReLU vs sigmoid slopes and vanishing gradients; gradient = slope of the loss for each weight, training aims for gradient near 0; why MSE for numbers and cross-entropy for classes/tokens.
+- Open: slope quick check (4 questions) not answered yet: line up 6 over 2; effect of slope 0; 0.5 multiplied over five layers; why ReLU beats sigmoid in deep nets.
+- Next: check those answers, offer to add the slope section to lesson 00, then Neural networks (roadmap item 1).
+
 ### 2026-12-21 — History: AI to Transformers, DL, backprop, NLP
 - Learned: AI ⊃ ML ⊃ DL ⊃ GenAI; timeline from symbolic AI to LLMs; why Transformers beat RNNs (parallel, so they scale); the 3 stages of making a chat model; neuron, layers, training loop, gradient descent, backprop by hand; tokens, embeddings, next-token prediction.
 - Files: `notes/00-history-ai-to-transformers.md` (rewritten in depth with 22 figures in `notes/assets/00/`, regenerate with `python notes/assets/00/make_figures.py`), `experiments/00_backprop_one_weight.py`
