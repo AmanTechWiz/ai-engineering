@@ -3,7 +3,7 @@
 Single source of truth for where I am. Any agent or environment (Mac, office laptop, cloud) reads this first and continues from here.
 
 ## Current focus
-- Not started. Next up: Foundations (Python, linear algebra, probability, PyTorch).
+- Course skills installed. Next: run `/start-learning` to take the placement quiz and create `LEARNING.md`.
 
 ## Log (newest first)
 <!-- Format: ### YYYY-MM-DD — topic
