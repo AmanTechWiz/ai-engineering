@@ -12,6 +12,10 @@ Single source of truth for where I am. Any agent or environment (Mac, office lap
 - Open questions / next step
 -->
 
+### 2026-12-22 — Validation and overfitting
+- Learned: train / validation / test split; validation loss; overfitting vs underfitting; early stopping. Explained overfitting correctly in my own words.
+- Next: slope quick check (still open), then Neural networks (roadmap item 1).
+
 ### 2026-12-21 — Follow-up: softmax, ReLU, slope and gradient, MSE
 - Covered in chat (not yet added to the lesson notes): logits to softmax probabilities; slope as rise over run; slope on a curve; ReLU vs sigmoid slopes and vanishing gradients; gradient = slope of the loss for each weight, training aims for gradient near 0; why MSE for numbers and cross-entropy for classes/tokens.
 - Open: slope quick check (4 questions) not answered yet: line up 6 over 2; effect of slope 0; 0.5 multiplied over five layers; why ReLU beats sigmoid in deep nets.
