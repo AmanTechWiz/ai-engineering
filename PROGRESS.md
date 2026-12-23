@@ -3,7 +3,7 @@
 Single source of truth for where I am. Any agent or environment (Mac, office laptop, cloud) reads this first and continues from here.
 
 ## Current focus
-- History done (AI → Transformers, DL, backprop, NLP). Next: roadmap item 1, Neural networks (course Phase 3).
+- Roadmap item 1, Neural networks: lesson 01 is ready. I'm studying it and typing the code myself.
 
 ## Log (newest first)
 <!-- Format: ### YYYY-MM-DD — topic
@@ -11,6 +11,14 @@ Single source of truth for where I am. Any agent or environment (Mac, office lap
 - Files added or changed
 - Open questions / next step
 -->
+
+### 2026-12-23 — Activation functions, and lesson 01 prepared
+- Learned: why activation functions are needed (each ReLU adds one bend; linear layers stay a straight line), ReLU formula, why sigmoid is fine at the output but not in deep hidden layers.
+- Finished reading lesson 00.
+- Prepared (not studied yet): `notes/01-neural-networks.md` and `.html`, `experiments/01_neural_network_from_scratch.py` (run and working), `experiments/01_neural_network_pytorch.py` (NOT run yet). Lesson 01 opens with a recap of slope, ReLU and vanishing gradients.
+- Also a claude.ai artifact "Neural networks from scratch" with a live network trainer.
+- Open: my exercise from chat (x=1, w1=1, w2=4, target=10, lr=0.01: loss, both gradients, new weights).
+- Next: study lesson 01, do its practice tasks and self-check, then item 4 (coding simple attention).
 
 ### 2026-12-22 — Validation and overfitting
 - Learned: train / validation / test split; validation loss; overfitting vs underfitting; early stopping. Explained overfitting correctly in my own words.
@@ -30,7 +38,8 @@ Single source of truth for where I am. Any agent or environment (Mac, office lap
 
 ## Next steps
 - [ ] Answer the self-check questions in `notes/00-history-ai-to-transformers.md`
-- [ ] Neural networks (roadmap item 1, course Phase 3)
+- [ ] Study lesson 01, Neural networks (roadmap item 1, course Phase 3): type the code, practice tasks, self-check
+- [ ] Then coding simple attention (roadmap item 4, course Phase 7)
 - [ ] Optionally run `/start-learning` to place myself in the course
 
 ## Roadmap (from my lead engineer, for applied AI roles)

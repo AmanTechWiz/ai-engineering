@@ -18,6 +18,8 @@ This repo is my AI Engineering learning log. I switch between environments (Mac,
 - `projects/`: end-to-end builds
 
 ## Working rules
+- Use the AI Engineering from Scratch course whenever it helps a topic, without waiting for me to ask. Cover everything the topic needs.
+- I practise by typing the code myself. Give me clear code to refer to; long test runs are not needed, but say plainly which code has not been run.
 - I push to GitHub myself from VS Code. Do not push to `main`. If you push, use a `claude/<topic>` branch, and only when I ask or when needed to carry progress between environments.
 - Teach as you go: explain concepts simply, keep code small and runnable, and put notes in `notes/`.
 - Never commit secrets, API keys or large data files.
